@@ -1,0 +1,11 @@
+﻿{
+  "name": "Manak Setu",
+  "short_name": "Manak Setu",
+  "description": "Indian Standards and BIS services assistant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f2e9",
+  "theme_color": "#14213d",
+  "icons": []
+}

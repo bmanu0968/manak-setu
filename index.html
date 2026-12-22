@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="documentTitle">Manak Setu — Indian Standards &amp; BIS Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14213d">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" width="38" height="38" fill="none">
+        <polygon points="24,2 43,13 43,35 24,46 5,35 5,13" stroke="currentColor" stroke-width="2"/>
+        <text x="24" y="29" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="currentColor">IS</text>
+      </svg>
+      <div>
+        <div class="brand-name">Manak Setu</div>
+        <div class="brand-sub" data-i18n="tagline">Indian Standards &amp; BIS Services Assistant</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="themeBtn" class="icon-btn" title="Toggle theme" aria-label="Toggle theme" data-i18n-title="themeToggle">◐</button>
+      <div class="lang-toggle" id="langToggle" role="group" aria-label="Select language" data-i18n-aria="selectLanguage">
+        <button type="button" class="active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="hi" aria-pressed="false">हिं</button>
+        <button type="button" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        <button type="button" data-lang="ta" aria-pressed="false">தமிழ்</button>
+        <button type="button" data-lang="te" aria-pressed="false">తెలుగు</button>
+      </div>
+    </div>
+  </div>
+  <nav class="wrap tabs" id="tabs" role="tablist" aria-label="Website sections" data-i18n-aria="websiteSections">
+    <button class="tab active" role="tab" aria-selected="true" aria-controls="panel-assistant" id="tab-assistant" data-tab="assistant" data-i18n="tabAssistant">Assistant</button>
+    <button class="tab" data-tab="learn" data-i18n="tabLearn">Problem Explained</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="panel-tools" id="tab-tools" data-tab="tools" data-i18n="tabTools">Tools</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="panel-wizard" id="tab-wizard" data-tab="wizard" data-i18n="tabWizard">Certification route</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="panel-industry" id="tab-industry" data-tab="industry" data-i18n="tabIndustry">Industry comparison</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="panel-checklist" id="tab-checklist" data-tab="checklist" data-i18n="tabChecklist">Certification Checklist</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="panel-labs" id="tab-labs" data-tab="labs" data-i18n="tabLabs">Find a Lab</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="panel-verify" id="tab-verify" data-tab="verify" data-i18n="tabVerify">Verify Licence</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="panel-faq" id="tab-faq" data-tab="faq" data-i18n="tabFaq">FAQ</button>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- ASSISTANT -->
+  <section class="panel active" id="panel-assistant" role="tabpanel" aria-labelledby="tab-assistant" tabindex="0">
+    <div class="two-col">
+      <div class="intro">
+        <h1 data-i18n="heroTitle">Find the right Indian Standard without reading the whole rulebook.</h1>
+        <p class="lede" data-i18n="heroLede">Ask in plain language. Get the IS code, certification scheme, tests, documents and lab route.</p>
+        <div class="stat-row">
+          <div><b id="statProducts">0</b><span data-i18n="statProducts">Products in demo dataset</span></div>
+          <div><b id="statLabs">0</b><span data-i18n="statLabs">Sample labs</span></div>
+          <div><b>5</b><span data-i18n="statLang">Languages</span></div>
+        </div>
+        <div class="try-list">
+          <p class="small" data-i18n="tryAsking">Try asking:</p>
+          <ul>
+            <li><a href="#" class="try" data-i18n="productHintLed">Which standard applies to LED bulbs?</a></li>
+            <li><a href="#" class="try" data-i18n="productHintHelmet">documents needed for helmet</a></li>
+            <li><a href="#" class="try" data-i18n="productHintTime">how long does ISI certification take?</a></li>
+            <li><a href="#" class="try" data-i18n="productHintCrs">what is CRS?</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="chat-card">
+        <div class="chat-head">
+          <span class="dot"></span>
+          <strong data-i18n="chatTitle">Manak Setu — assistant</strong>
+          <span class="chat-actions">
+            <button id="exportBtn" title="Export chat" aria-label="Export chat" data-i18n-title="exportChat">⬇</button>
+            <button id="clearBtn" title="Clear chat" aria-label="Clear chat" data-i18n-title="clearChat">✕</button>
+          </span>
+        </div>
+        <div class="chat-body" id="chatBody" aria-live="polite" aria-label="Conversation" data-i18n-aria="conversation"></div>
+        <div class="chip-row" id="chipRow"></div>
+        <div class="chat-input-row">
+          <button id="micBtn" class="mic" title="Voice input" aria-label="Voice input" data-i18n-title="voiceInput">🎤</button>
+          <label class="visually-hidden" for="chatInput" data-i18n="chatInputLabel">Ask about a product or requirement</label>
+          <input id="chatInput" type="text" autocomplete="off" data-i18n-ph="placeholder" placeholder="Type a product or question…">
+          <button id="sendBtn" class="send" data-i18n="send">Ask</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools" tabindex="0">
+    <h2 data-i18n="toolsTitle">Product comparison tools</h2>
+    <p class="small" data-i18n="toolsIntro">Compare products side by side across standards, scheme, tests, documents, time, and sample labs.</p>
+
+    <div class="compare-card">
+      <div class="filters">
+        <label class="visually-hidden" for="compareProductA" data-i18n="firstProduct">First product</label>
+        <select id="compareProductA"></select>
+        <label class="visually-hidden" for="compareProductB" data-i18n="secondProduct">Second product</label>
+        <select id="compareProductB"></select>
+      </div>
+      <div class="action-row">
+        <button class="btn" id="compareProductsBtn" type="button" data-i18n="compareProducts">Compare products</button>
+      </div>
+      <div id="productComparisonResult" aria-live="polite"></div>
+    </div>
+
+    <div class="timeline-card" style="margin-top:28px;">
+      <h3 data-i18n="timelinePlanner">Timeline planner</h3>
+      <p class="small" data-i18n="timelinePlannerHint">Pick a product and an intended start date to estimate when each certification step may fall.</p>
+      <div class="filters">
+        <label class="visually-hidden" for="timelineProduct" data-i18n="productLabel">Product</label>
+        <select id="timelineProduct"></select>
+        <label class="visually-hidden" for="timelineStartDate" data-i18n="startDate">Start date</label>
+        <input id="timelineStartDate" type="date">
+        <button class="btn" id="buildTimelineBtn" type="button" data-i18n="buildTimeline">Build timeline</button>
+      </div>
+      <div id="timelinePlannerResult" aria-live="polite"></div>
+    </div>
+
+    <div class="readiness-card" style="margin-top:28px;" aria-live="polite">
+      <div class="readiness-head">
+        <h3 data-i18n="readinessCheck">Readiness check</h3>
+        <span class="small" data-i18n="sixChecks">6 yes/no checks</span>
+      </div>
+      <div class="readiness-controls">
+        <select id="toolsReadinessProduct"></select>
+      </div>
+      <div class="score-row">
+        <div class="score-ring" id="toolsReadinessRing"><span id="toolsReadinessScore">0%</span></div>
+        <div class="score-copy">
+          <strong id="toolsReadinessLabel">Ready to apply?</strong>
+          <p id="toolsReadinessSummary">Answer the prompts below to estimate your filing readiness.</p>
+          <ul id="toolsReadinessAdvice"></ul>
+        </div>
+      </div>
+      <div class="readiness-questions" id="readinessQuestions">
+        <label class="readiness-check-item"><input type="checkbox" data-readiness-item="standard"><span data-i18n="readinessStandard">I have identified the applicable Indian Standard and scheme.</span></label>
+        <label class="readiness-check-item"><input type="checkbox" data-readiness-item="documents"><span data-i18n="readinessDocuments">Key application documents are ready.</span></label>
+        <label class="readiness-check-item"><input type="checkbox" data-readiness-item="lab"><span data-i18n="readinessLab">A test lab or lab path has been shortlisted.</span></label>
+        <label class="readiness-check-item"><input type="checkbox" data-readiness-item="factory"><span data-i18n="readinessFactory">Factory / production details and product specs are ready.</span></label>
+        <label class="readiness-check-item"><input type="checkbox" data-readiness-item="labels"><span data-i18n="readinessLabels">Labelling and marking requirements are understood.</span></label>
+        <label class="readiness-check-item"><input type="checkbox" data-readiness-item="fees"><span data-i18n="readinessFees">Application fee / payment path and submission plan are ready.</span></label>
+      </div>
+    </div>
+
+    <div class="renewal-card" aria-live="polite" aria-atomic="true">
+      <h3 data-i18n="renewalTracker">Renewal tracker</h3>
+      <p class="small" data-i18n="renewalIntro">Enter the expiry date shown on your licence to see how much time remains.</p>
+      <label for="renewalExpiryDate" data-i18n="licenceExpiry">Licence expiry date</label>
+      <input id="renewalExpiryDate" type="date" aria-describedby="renewalHint renewalResult">
+      <p class="small" id="renewalHint" data-i18n="renewalHint">Green: more than 90 days · Amber: 31–90 days · Red: 30 days or fewer, or expired.</p>
+      <div id="renewalResult" class="renewal-result" role="status">Choose an expiry date to start the countdown.</div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATION WIZARD -->
+  <section class="panel" id="panel-wizard" role="tabpanel" aria-labelledby="tab-wizard" tabindex="0">
+    <h2 data-i18n="wizardTitle">Find your certification route</h2>
+    <p class="small" data-i18n="wizardIntro">Answer a few questions for a sample route. Confirm requirements with BIS before applying.</p>
+    <form id="wizardForm" class="wizard-form">
+      <label for="wizardProduct" data-i18n="wizardProduct">What product do you make or sell?</label>
+      <select id="wizardProduct" required></select>
+      <label for="wizardOrigin" data-i18n="wizardOrigin">Where is it manufactured?</label>
+      <select id="wizardOrigin"><option value="india" data-i18n="originIndia">India</option><option value="foreign" data-i18n="originForeign">Outside India</option></select>
+      <label for="wizardPurpose" data-i18n="wizardPurpose">What do you want to do?</label>
+      <select id="wizardPurpose"><option value="sell" data-i18n="purposeSell">Sell in India</option><option value="explore" data-i18n="purposeExplore">Explore applicable standards</option></select>
+      <button class="btn" type="submit" data-i18n="wizardSubmit">Show suggested route</button>
+    </form>
+    <div id="wizardResult" class="route-result" aria-live="polite"></div>
+  </section>
+
+  <!-- INDUSTRY CLASSIFIER -->
+  <section class="panel" id="panel-industry" role="tabpanel" aria-labelledby="tab-industry" tabindex="0">
+    <h2 data-i18n="industryTitle">Compare industries for a product</h2>
+    <p class="small" data-i18n="industryIntro">Choose a product to see its relevant industries, then compare the industries you select.</p>
+    <div class="model-notice">
+      <strong data-i18n="modelNoticeTitle">Demo analysis, not an official decision.</strong>
+      <span data-i18n="modelNoticeText">The model uses synthetic examples based on the sample catalog and illustrative industry profiles. Results are exploratory and do not establish BIS compliance, certification, or licence eligibility.</span>
+    </div>
+    <section class="compare-card industry-workspace" aria-labelledby="industryProductTitle">
+      <label class="industry-product-label" id="industryProductTitle" for="industryProduct" data-i18n="industrySelectProduct">1. Select a product</label>
+      <div class="filters">
+        <select id="industryProduct" aria-labelledby="industryProductTitle"></select>
+      </div>
+      <div id="industryPrediction" aria-live="polite"></div>
+      <h3 data-i18n="industrySelect">2. Select industries to compare</h3>
+      <p class="small" data-i18n="industrySelectHint">The list changes with the selected product. Choose at least two industries to compare model matches, illustrative advantages, and disadvantages.</p>
+      <fieldset class="industry-selection">
+        <legend class="visually-hidden" data-i18n="industriesToCompare">Industries to compare</legend>
+        <div id="industryChoices" class="industry-choices"></div>
+      </fieldset>
+      <div class="action-row">
+        <button class="btn" id="compareIndustries" data-i18n="compareSelectedIndustries">Compare selected industries</button>
+      </div>
+      <div id="industryComparison" aria-live="polite"></div>
+      <div class="certificate-actions">
+        <button class="btn" id="generateIndustryCertificate" type="button" disabled data-i18n="generateComparison">Generate demo standards comparison</button>
+        <button class="btn certificate-print" id="printIndustryCertificate" type="button" hidden data-i18n="printPdf">Print / Save as PDF</button>
+      </div>
+      <section id="industryCertificate" class="assessment-certificate" aria-live="polite"></section>
+    </section>
+    <p id="modelMetrics" class="model-footnote"></p>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section class="panel" id="panel-checklist" role="tabpanel" aria-labelledby="tab-checklist" tabindex="0">
+    <h2 data-i18n="checkTitle">Certification checklist</h2>
+    <p class="small" data-i18n="checkSub">Pick a product to generate its document and test checklist. Progress is saved in your browser.</p>
+    <div class="filters"><label class="visually-hidden" for="checkProduct" data-i18n="selectProduct">Select a product</label><select id="checkProduct"></select></div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <p class="small" id="progressText"></p>
+    <div class="check-grid">
+      <div><h3 data-i18n="documentsHeading">Documents</h3><ul class="checklist" id="docList"></ul></div>
+      <div><h3 data-i18n="testsHeading">Tests to pass</h3><ul class="checklist" id="testList"></ul></div>
+    </div>
+    <div class="action-row">
+      <button class="btn" id="printCheck" data-i18n="printCheck">Print checklist</button>
+      <button class="btn" id="shareCheck" type="button">Share checklist</button>
+    </div>
+    <section class="timeline-card" aria-labelledby="timelineTitle">
+      <h3 id="timelineTitle" data-i18n="timelineTitle">Application timeline tracker</h3>
+      <p class="small" data-i18n="timelineHint">Track your own progress; these are general planning stages, not official BIS timelines.</p>
+      <ul id="timelineList" class="timeline-list"></ul>
+      <div class="filters reminder-row">
+        <label for="reminderDate" data-i18n="reminderDate">Reminder date</label>
+        <input id="reminderDate" type="date">
+        <button class="btn" id="saveReminder" data-i18n="saveReminder">Save reminder</button>
+        <button class="btn" id="enableReminder" data-i18n="enableReminder">Enable browser notifications</button>
+      </div>
+      <p id="reminderStatus" class="small" role="status"></p>
+      <p class="small" data-i18n="reminderHint">Browser reminders are checked the next time you open this site on or after the selected date.</p>
+    </section>
+  </section>
+
+  <!-- LABS -->
+  <section class="panel" id="panel-labs" role="tabpanel" aria-labelledby="tab-labs" tabindex="0">
+    <h2 data-i18n="labTitle">Find a testing lab</h2>
+    <p class="small" data-i18n="sampleLabs">Sample entries for the prototype. A production build would load BIS-recognised lab data.</p>
+    <div class="filters">
+      <label class="visually-hidden" for="labState" data-i18n="allStates">All states</label>
+      <select id="labState"></select>
+      <label class="visually-hidden" for="labType" data-i18n="allProductTypes">All product types</label>
+      <select id="labType"></select>
+    </div>
+    <div class="lab-grid" id="labGrid"></div>
+  </section>
+
+  <!-- VERIFY -->
+  <section class="panel" id="panel-verify" role="tabpanel" aria-labelledby="tab-verify" tabindex="0">
+    <h2 data-i18n="verifyTitle">Verify a BIS licence</h2>
+    <p class="small" data-i18n="verifyHint">Demo records only; do not use these results to verify a real licence. Examples: CM/L-1000001, R-41000002, CM/L-9999999.</p>
+    <div class="filters">
+      <label class="visually-hidden" id="licenceInputLabel" for="licInput" data-i18n="licenceInputLabel">Licence or registration number</label>
+      <input id="licInput" type="text" placeholder="CM/L-1000001" aria-labelledby="licenceInputLabel">
+      <button class="btn" id="licBtn" data-i18n="verify">Verify</button>
+    </div>
+    <div id="licResult"></div>
+  </section>
+
+  <!-- LEARN -->
+  <section class="panel" id="panel-learn">
+    <h2 data-i18n="learnTitle">The problem in simple words</h2>
+
+    <div class="story">
+      <h3 data-i18n="storyTitle">A small story</h3>
+      <p data-i18n="storyText">Ravi starts a small factory that makes LED bulbs. Before he can sell them, he must meet an Indian Standard and put the ISI mark on his product. But he doesn't know which standard applies, which tests are needed, which lab to go to, or what papers to submit. He loses weeks searching PDFs and websites, or pays an agent.</p>
+    </div>
+
+    <div class="ba-grid">
+      <div class="ba bad">
+        <h3 data-i18n="today">Today</h3>
+        <ul>
+          <li data-i18n="problemOne">Thousands of standards spread across PDFs and portals</li>
+          <li data-i18n="problemTwo">Technical language that is hard to follow</li>
+          <li data-i18n="problemThree">Small businesses have no compliance team</li>
+          <li data-i18n="problemFour">Consumers can't tell if a mark is genuine</li>
+        </ul>
+      </div>
+      <div class="ba good">
+        <h3 data-i18n="withManakSetu">With Manak Setu</h3>
+        <ul>
+          <li data-i18n="solutionOne">Ask in plain language</li>
+          <li data-i18n="solutionTwo">IS code, scheme, tests, documents and labs in one place</li>
+          <li data-i18n="solutionThree">Step-by-step checklist with progress</li>
+          <li data-i18n="solutionFour">Verify a licence number in seconds</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 data-i18n="howItWorks">How it works</h3>
+    <div class="flow">
+      <div><span>1</span><b data-i18n="stepAsk">You ask</b><p data-i18n="stepAskExample">"Documents for helmet"</p></div>
+      <div><span>2</span><b data-i18n="stepUnderstands">It understands</b><p data-i18n="stepUnderstandsText">Finds the product and what you want to know</p></div>
+      <div><span>3</span><b data-i18n="stepLooksUp">It looks up</b><p data-i18n="stepLooksUpText">Matches the IS code, scheme and tests</p></div>
+      <div><span>4</span><b data-i18n="stepGetSteps">You get steps</b><p data-i18n="stepGetStepsText">Documents, labs, timeline, checklist</p></div>
+    </div>
+    <div class="filters">
+      <button class="btn" id="playDemo" data-i18n="playDemo">▶ Play guided demo</button>
+      <button class="btn" id="openCheck" data-i18n="openChecklist">Open checklist</button>
+    </div>
+
+    <div class="wizard">
+      <h3 data-i18n="routeApplies">Which route applies to me?</h3>
+      <div class="filters">
+        <select id="wzWho">
+          <option value="maker" data-i18n="whoMaker">I make products in India</option>
+          <option value="importer" data-i18n="whoImporter">I import products</option>
+          <option value="consumer" data-i18n="whoConsumer">I'm a consumer</option>
+        </select>
+        <select id="wzType">
+          <option value="elec" data-i18n="typeElectronics">Electronics / IT goods (chargers, TVs, power banks)</option>
+          <option value="other" data-i18n="typeOther">Other products (cement, helmets, cables, toys…)</option>
+          <option value="unsure" data-i18n="typeUnsure">Not sure</option>
+        </select>
+        <button class="btn" id="wzBtn" data-i18n="showRoute">Show my route</button>
+      </div>
+      <div id="wzResult"></div>
+    </div>
+
+    <section class="readiness-card" aria-live="polite">
+      <div class="readiness-head">
+        <h3 data-i18n="quickMeter">Quick compliance meter</h3>
+        <span class="small" data-i18n="estimateReadiness">Estimate readiness for a product</span>
+      </div>
+      <div class="readiness-controls">
+        <select id="meterProduct"></select>
+        <select id="meterGoal">
+          <option value="sell" data-i18n="goalSell">Selling in India</option>
+          <option value="export" data-i18n="goalImportExport">Import or export</option>
+          <option value="check" data-i18n="goalCheckRoute">Just checking the route</option>
+        </select>
+      </div>
+      <div class="score-row">
+        <div class="score-ring" id="scoreRing"><span id="readinessScore">0%</span></div>
+        <div class="score-copy">
+          <strong id="meterRoute">Route</strong>
+          <p id="meterSummary"></p>
+          <ul id="meterChecklist"></ul>
+        </div>
+      </div>
+    </section>
+
+    <h3 data-i18n="glossary">Glossary</h3>
+    <div class="filters"><input id="glSearch" type="search" placeholder="Search a term (ISI, CRS, QCO, RAG…)" data-i18n-ph="glossarySearch"></div>
+    <div class="gl-grid" id="glList"></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="panel" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq" tabindex="0">
+    <h2 data-i18n="faqTitle">Frequently asked questions</h2>
+    <div id="faqList"></div>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  <p class="small" data-i18n="disclaimer">Prototype for SIH26107. Sample data only — verify with the official BIS portal. Not affiliated with the Bureau of Indian Standards.</p>
+  <p class="small"><a href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="bisLink">Visit the official BIS website</a></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="industry-model.js"></script>
+<script src="app.js"></script>
+<script>if("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("service-worker.js").catch(error => console.info("Offline cache unavailable", error));</script>
+</body>
+</html>

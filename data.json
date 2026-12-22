@@ -1,0 +1,499 @@
+{
+  "products": [
+    {
+      "id": "led",
+      "name": "LED Bulbs / Lamps",
+      "aliases": [
+        "led",
+        "led bulb",
+        "led lamp",
+        "bulb",
+        "light bulb"
+      ],
+      "sector": "Electrical",
+      "code": "IS 16102 (Part 1 & 2)",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Marking & labelling",
+        "Electrical safety",
+        "Luminous flux & efficacy",
+        "Power factor",
+        "Life test (sample)"
+      ],
+      "note": "Self-ballasted LED lamps for general lighting."
+    },
+    {
+      "id": "cement",
+      "name": "Ordinary Portland Cement",
+      "aliases": [
+        "cement",
+        "opc",
+        "portland cement"
+      ],
+      "sector": "Construction",
+      "code": "IS 269",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Chemical composition",
+        "Fineness",
+        "Setting time",
+        "Compressive strength",
+        "Soundness"
+      ],
+      "note": "Mandatory ISI certification for sale in India."
+    },
+    {
+      "id": "helmet",
+      "name": "Two-wheeler Helmets",
+      "aliases": [
+        "helmet",
+        "bike helmet",
+        "two wheeler helmet",
+        "two-wheeler helmet"
+      ],
+      "sector": "Automotive & Safety",
+      "code": "IS 4151",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Impact absorption",
+        "Penetration resistance",
+        "Retention system strength",
+        "Field of vision",
+        "Marking"
+      ],
+      "note": "Protective helmets for two-wheeler riders."
+    },
+    {
+      "id": "charger",
+      "name": "Mobile Phone Chargers / Adapters",
+      "aliases": [
+        "charger",
+        "mobile charger",
+        "phone charger",
+        "adapter",
+        "power adapter"
+      ],
+      "sector": "Electronics & IT",
+      "code": "IS 13252 (Part 1)",
+      "scheme": "CRS",
+      "mandatory": true,
+      "tests": [
+        "Electrical safety",
+        "Temperature rise",
+        "Insulation resistance",
+        "Abnormal operation",
+        "Marking"
+      ],
+      "note": "Falls under the Electronics & IT Goods compulsory registration order."
+    },
+    {
+      "id": "toys",
+      "name": "Toys",
+      "aliases": [
+        "toy",
+        "toys",
+        "kids toy",
+        "children toy"
+      ],
+      "sector": "Consumer Goods",
+      "code": "IS 9873 (Parts 1–9)",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Mechanical & physical properties",
+        "Flammability",
+        "Migration of certain elements",
+        "Small parts check",
+        "Marking"
+      ],
+      "note": "Safety requirements for toys."
+    },
+    {
+      "id": "water",
+      "name": "Packaged Drinking Water",
+      "aliases": [
+        "packaged water",
+        "bottled water",
+        "drinking water",
+        "water bottle"
+      ],
+      "sector": "Food & Beverage",
+      "code": "IS 14543",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Microbiological tests",
+        "Chemical parameters",
+        "Physical parameters",
+        "Container requirements"
+      ],
+      "note": "Mandatory certification before packaging and sale."
+    },
+    {
+      "id": "cooker",
+      "name": "Pressure Cookers",
+      "aliases": [
+        "pressure cooker",
+        "cooker"
+      ],
+      "sector": "Home Appliances",
+      "code": "IS 2347",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Hydrostatic pressure",
+        "Safety valve operation",
+        "Gasket test",
+        "Handle strength",
+        "Material check"
+      ],
+      "note": "Aluminium pressure cookers."
+    },
+    {
+      "id": "tmt",
+      "name": "TMT Steel Bars",
+      "aliases": [
+        "tmt",
+        "tmt bar",
+        "steel bar",
+        "rebar",
+        "reinforcement bar"
+      ],
+      "sector": "Construction",
+      "code": "IS 1786",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Chemical composition",
+        "Yield strength",
+        "Tensile strength",
+        "Elongation",
+        "Bend & rebend test"
+      ],
+      "note": "High strength deformed steel bars for concrete reinforcement."
+    },
+    {
+      "id": "cable",
+      "name": "PVC Insulated Cables",
+      "aliases": [
+        "cable",
+        "wire",
+        "electrical wire",
+        "pvc cable",
+        "wiring"
+      ],
+      "sector": "Electrical",
+      "code": "IS 694 / IS 1554",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Conductor resistance",
+        "Insulation resistance",
+        "High voltage test",
+        "Tensile & elongation",
+        "Flammability"
+      ],
+      "note": "PVC insulated cables up to 1100 V."
+    },
+    {
+      "id": "fan",
+      "name": "Electric Ceiling Fans",
+      "aliases": [
+        "fan",
+        "ceiling fan",
+        "electric fan"
+      ],
+      "sector": "Home Appliances",
+      "code": "IS 374",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Electrical safety",
+        "Air delivery",
+        "Speed regulation",
+        "Insulation resistance",
+        "Marking"
+      ],
+      "note": "Electric ceiling fans and regulators."
+    },
+    {
+      "id": "stove",
+      "name": "Domestic Gas Stoves",
+      "aliases": [
+        "gas stove",
+        "stove",
+        "lpg stove",
+        "cooktop"
+      ],
+      "sector": "Home Appliances",
+      "code": "IS 4246",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Gas tightness",
+        "Burner performance",
+        "Flame stability",
+        "Thermal efficiency",
+        "Marking"
+      ],
+      "note": "Domestic LPG stoves."
+    },
+    {
+      "id": "plug",
+      "name": "Plugs & Socket-outlets",
+      "aliases": [
+        "plug",
+        "socket",
+        "switch socket",
+        "extension board"
+      ],
+      "sector": "Electrical",
+      "code": "IS 1293",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Dimensions",
+        "Protection against shock",
+        "Temperature rise",
+        "Mechanical strength",
+        "Resistance to heat"
+      ],
+      "note": "Plugs and socket-outlets up to 250 V, 16 A."
+    },
+    {
+      "id": "heater",
+      "name": "Storage Water Heaters",
+      "aliases": [
+        "water heater",
+        "geyser",
+        "storage heater"
+      ],
+      "sector": "Home Appliances",
+      "code": "IS 2082",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Electrical safety",
+        "Thermostat performance",
+        "Pressure test",
+        "Energy consumption",
+        "Marking"
+      ],
+      "note": "Electric storage water heaters."
+    },
+    {
+      "id": "hdpe",
+      "name": "HDPE Pipes (water supply)",
+      "aliases": [
+        "hdpe",
+        "hdpe pipe",
+        "water pipe",
+        "plastic pipe"
+      ],
+      "sector": "Construction",
+      "code": "IS 4984",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Dimensions",
+        "Hydrostatic strength",
+        "Melt flow rate",
+        "Carbon black content",
+        "Marking"
+      ],
+      "note": "HDPE pipes for potable water supply."
+    },
+    {
+      "id": "steeltube",
+      "name": "Steel Tubes",
+      "aliases": [
+        "steel tube",
+        "steel pipe",
+        "gi pipe"
+      ],
+      "sector": "Construction",
+      "code": "IS 1239",
+      "scheme": "ISI",
+      "mandatory": true,
+      "tests": [
+        "Dimensions",
+        "Tensile test",
+        "Flattening test",
+        "Hydrostatic test",
+        "Zinc coating (GI)"
+      ],
+      "note": "Mild steel tubes for water, gas and general use."
+    },
+    {
+      "id": "footwear",
+      "name": "Leather Footwear",
+      "aliases": [
+        "footwear",
+        "shoes",
+        "leather shoes",
+        "sandals",
+        "chappal"
+      ],
+      "sector": "Consumer Goods",
+      "code": "IS 15298 (relevant parts)",
+      "scheme": "Voluntary",
+      "mandatory": false,
+      "tests": [
+        "Upper material strength",
+        "Sole abrasion",
+        "Flexing resistance",
+        "Bond strength",
+        "Marking"
+      ],
+      "note": "Requirements vary by footwear type."
+    },
+    {
+      "id": "mixer",
+      "name": "Mixer Grinders",
+      "aliases": [
+        "mixer",
+        "mixer grinder",
+        "grinder",
+        "food mixer"
+      ],
+      "sector": "Home Appliances",
+      "code": "IS 4250",
+      "scheme": "Voluntary",
+      "mandatory": false,
+      "tests": [
+        "Electrical safety",
+        "Motor performance",
+        "Jar strength",
+        "Insulation resistance",
+        "Marking"
+      ],
+      "note": "Electric food mixers and grinders."
+    },
+    {
+      "id": "tv",
+      "name": "Television Sets",
+      "aliases": [
+        "tv",
+        "television",
+        "led tv",
+        "smart tv"
+      ],
+      "sector": "Electronics & IT",
+      "code": "IS 616",
+      "scheme": "CRS",
+      "mandatory": true,
+      "tests": [
+        "Electrical safety",
+        "EMI/EMC",
+        "Marking",
+        "Temperature rise",
+        "Mechanical stability"
+      ],
+      "note": "Audio, video and similar electronic apparatus — safety."
+    },
+    {
+      "id": "powerbank",
+      "name": "Power Banks / Lithium Cells",
+      "aliases": [
+        "power bank",
+        "powerbank",
+        "lithium cell",
+        "battery",
+        "li-ion"
+      ],
+      "sector": "Electronics & IT",
+      "code": "IS 16046 (Part 2)",
+      "scheme": "CRS",
+      "mandatory": true,
+      "tests": [
+        "External short circuit",
+        "Overcharge",
+        "Forced discharge",
+        "Thermal abuse",
+        "Marking"
+      ],
+      "note": "Secondary lithium cells and batteries — safety."
+    }
+  ],
+  "labs": [
+    {
+      "name": "Sample Electrical & Lighting Test Lab",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "types": [
+        "Electrical",
+        "Electronics & IT"
+      ],
+      "contact": "labs@example.org"
+    },
+    {
+      "name": "Sample Construction Materials Lab",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "types": [
+        "Construction"
+      ],
+      "contact": "info@example.org"
+    },
+    {
+      "name": "Sample Food & Water Testing Lab",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "types": [
+        "Food & Beverage"
+      ],
+      "contact": "food@example.org"
+    },
+    {
+      "name": "Sample Electronics EMC Lab",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "types": [
+        "Electronics & IT",
+        "Electrical"
+      ],
+      "contact": "emc@example.org"
+    },
+    {
+      "name": "Sample Appliance Safety Lab",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "types": [
+        "Home Appliances",
+        "Electrical"
+      ],
+      "contact": "safety@example.org"
+    },
+    {
+      "name": "Sample Automotive & Safety Gear Lab",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "types": [
+        "Automotive & Safety",
+        "Consumer Goods"
+      ],
+      "contact": "auto@example.org"
+    },
+    {
+      "name": "Sample Metallurgical Lab",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "types": [
+        "Construction"
+      ],
+      "contact": "metal@example.org"
+    },
+    {
+      "name": "Sample Toy & Footwear Lab",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "types": [
+        "Consumer Goods"
+      ],
+      "contact": "consumer@example.org"
+    }
+  ]
+}
